@@ -80,6 +80,11 @@ printf("%.2g%%",f)
 
 # Vectors and Quaternions
 
+## Getting random Vectors
+
+### sample_sphere_uniform() vs sample_direction_uniform()
+
+
 ## Rotating Quaternions
 
 A common mistake I used to make when trying to rotate quaternions is constructing a matrix and turning the matrix into a quaternion.
@@ -117,9 +122,6 @@ To get the Y-Axis component from a `orient`:
 vector y-axis = qrotate(p@orient,{0,1,0}) //Vector parameter is the Axis
 ```
 
-## Getting random Vectors
-
-If you are trying to get random vectors in VEX, your first thought might be to use `vector v = rand(@ptnum)` however, this has a tendency towards positive vectors and generally does not give a good result. The solution is to use built in sample functions.
 
 ## Getting OBJ level transforms to VEX
 
