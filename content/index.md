@@ -16,7 +16,7 @@ Check out some notes listed on the catalog on the right and the links below or y
 [[realistic-paint-mixing|1. Tool/Case Study - Realistic Paint Mixing in Houdini using MixBox]]
 [[weaver|2. Tool - Weaver - Weave diagram to 3D node suite]]
   
-## Houdini
+## [[houdini/index|Houdini]]
 [[APEX]]  [[Solaris]]  [[pdg|PDG]]  [[Useful Nodes]]
 ## Solvers
 [[POP]]  [[Pyro]]  [[RBD Bullet]]  [[Vellum]]  [[FLIP]]  [[MPM]]
